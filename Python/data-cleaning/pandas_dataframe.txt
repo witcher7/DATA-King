@@ -62,3 +62,88 @@ print(df.describe())
 df.info() # it will return the data type of each column and the memory usage
 print(df.info())
 
+## df.nunique() is used to get the number of unique values in each column
+df.nunique() # it will return the number of unique values in each column
+print(df.nunique())
+> df['Name'].nunique()
+
+## df.unique() is used to get the unique values in a column
+df['Name'].unique() # it will return the unique values in column Name
+print(df['Name'].unique())
+
+## df.value_counts() is used to get the count of each unique value in a column
+df['A'].value_counts() # it will return the count of each unique value in column A
+print(df['A'].value_counts())
+
+## df.dtypes is used to get the data type of each column
+df.dtypes # it will return the data type of each column
+print(df.dtypes)
+
+df['A'].dtype # it will return the data type of column A
+print(df['A'].dtype)
+
+# df.astype() is used to change the data type of a column
+df['A'] = df['A'].astype('int64')
+print(df['A'].dtype)
+
+
+## df.counts() is used to get the number of non-null values in each column
+df.count() # it will return the number of non-null values in each column
+print(df.count())
+df['Name'].count() # it will return the number of non-null values in column Name
+print(df['Name'].count())
+
+df.value_counts() # it will return the count of each unique value in the dataframe
+print(df.value_counts())
+df['A'].value_counts() # it will return the count of each unique value in column A
+print(df['A'].value_counts())
+
+import pandas as pd 
+df= pd.read_csv('data.csv')
+print(df) # to read the csv file
+print(df.head()) # to read the first 5 rows of the dataframe
+print(df.tail()) # to read the last 5 rows of the dataframe
+
+df2 = pd.read_csv('data2.csv',header=None)
+# header gives the column names of the dataframe if header=None then it will not take the first row as column names
+
+
+## df + 10 / df.add(10) adds 10 to each value in the dataframe
+## df - 10 / df.sub(10) subtracts 10 from each value in the dataframe
+## df * 10 / df.mul(10) multiplies each value in the dataframe by 10
+## df / 10 / df.div(10) divides each value in the dataframe by 10
+## df // 10 / df.floordiv(10) performs floor division on each value in the dataframe by 10
+## df % 10 / df.mod(10) performs modulo operation on each value in the dataframe by 10
+## df ** 2 / df.pow(2) raises each value in the dataframe to the power of 2
+
+## dfr.round() is used to round the values in the dataframe
+df.round(2) # it will round the values in the dataframe to 2 decimal places
+print(df.round(2))
+
+## df.ceil() is used to round the values in the dataframe to the nearest integer
+df.ceil() # it will round the values in the dataframe to the nearest integer
+print(df.ceil())
+
+## df.floor() is used to round the values in the dataframe to the nearest integer
+df.floor() # it will round the values in the dataframe to the nearest integer
+print(df.floor())
+
+## df.abs() is used to get the absolute value of each value in the dataframe
+df.abs() # it will get the absolute value of each value in the dataframe
+print(df.abs())
+
+## df.sqrt() is used to get the square root of each value in the dataframe
+df.sqrt() # it will get the square root of each value in the dataframe
+print(df.sqrt())
+
+## df.sum() is used to get the sum of each column in the dataframe
+df.sum() # it will get the sum of each column in the dataframe
+print(df.sum())
+
+## df.max() is used to get the maximum value in each column
+df.max() # it will get the maximum value in each column
+print(df.max())
+
+## df.min() is used to get the minimum value in each column
+df.min() # it will get the minimum value in each column
+print(df.min())
