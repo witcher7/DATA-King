@@ -25,3 +25,40 @@ print(df)
 
 df.loc[1, "A"] # it will return the value at row 1 and column A
 print(df.loc[1, "A"])
+
+## iloc is used to access a group of rows and columns by integer position(s)
+df.iloc[1, 0] # it will return the value at row 1 and column 0
+print(df.iloc[1, 0]) 
+
+# differnce between iloc and loc
+# iloc is integer location based, so it will return the value at row 1 and column 0
+# loc is label based, so it will return the value at row 1 and column A 
+
+df['A'][1] = 2222
+OR
+df.at[1, 'A'] = 2222
+OR
+df.iloc[0]['A'] = 2222
+
+## df.sample() is used to get a random sample of rows from the dataframe
+df.sample() # it will return a random row from the dataframe
+print(df.sample())
+
+df.sample(n=2) # it will return 2 random rows from the dataframe
+print(df.sample(n=2))
+
+df.sample(frac=0.5) # it will return 50% of the rows from the dataframe
+
+df.head(2) # it will return first 2 rows from the dataframe
+print(df.head(2))
+
+df.tail(2) # it will return last 2 rows from the dataframe
+print(df.tail(2))
+
+df.describe() # it will return statistical summary of the dataframe
+print(df.describe())
+
+## df.info() is used to get a concise summary of the dataframe
+df.info() # it will return the data type of each column and the memory usage
+print(df.info())
+
