@@ -1,0 +1,13 @@
+# series is a 1D array
+# difference between series and dataframe is that series is 1D and dataframe is 2D
+
+import pandas as pd
+scalar = pd.Series(5)
+print(scalar)
+
+# it is less useful than dataframe as 
+# it is just a single column with no column name
+
+string_list = ["apple", "banana", "orange"]
+series = pd.Series(string_list)
+print(series)
