@@ -147,3 +147,10 @@ print(df.max())
 ## df.min() is used to get the minimum value in each column
 df.min() # it will get the minimum value in each column
 print(df.min())
+
+### TO view specific columns
+df[['A', 'B']] # it will view columns A and B
+print(df[['A', 'B']])
+
+df[['First Name','Age','Phone']] # it will view columns First Name, Age and Phone
+print(df[['First Name','Age','Phone']])
